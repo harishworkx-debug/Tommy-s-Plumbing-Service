@@ -168,13 +168,13 @@ export function ServicePage({ service }: { service: Service }) {
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
           {locations.map((l) => (
             <Reveal key={l.slug}>
-              <a
+              <AppLink
                 href={`/plumber-${l.slug}-ca/`}
                 className="flex items-center gap-2 rounded-xl border border-border bg-card px-4 py-3 text-sm font-semibold hover:border-primary"
               >
-                <Wrench className="h-4 w-4 text-primary" />
-                {l.name}
-              </a>
+                <Wrench className="h-4 w-4 shrink-0 text-primary" />
+                {service.name} in {l.name}
+              </AppLink>
             </Reveal>
           ))}
         </div>

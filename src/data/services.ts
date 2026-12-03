@@ -583,7 +583,7 @@ export const services: Service[] = [
       "Modern materials that resist corrosion and scale",
       "Reduced risk of a sudden burst and major water damage",
       "Reroutes that permanently remove problem sections from inaccessible areas",
-      "upfront pricing and specialized warranties on qualifying work",
+      "Upfront pricing and specialized warranties on qualifying work",
     ],
     diagnostic: [
       { h: "Identify the material and age", p: "Galvanized, copper, CPVC and PEX each fail differently and need different repair strategies." },
@@ -670,7 +670,7 @@ export const services: Service[] = [
       "Honest guidance on repair versus replacement based on age and condition",
       "Improved efficiency after sediment removal and burner service",
       "Code-compliant venting, strapping and relief valve installation",
-      "upfront pricing and specialized warranties on qualifying work",
+      "Upfront pricing and specialized warranties on qualifying work",
     ],
     diagnostic: [
       { h: "Confirm the symptom", p: "No heat, not enough heat, or a leak; each points down a different diagnostic path." },
@@ -686,7 +686,7 @@ export const services: Service[] = [
       { h: "Review the outlook", p: "You get a clear picture of remaining service life so the next failure is not a surprise." },
     ],
     expect:
-      "Most repairs are completed in one visit because our trucks carry the common failure parts. If the tank itself has failed, we will quote replacement immediately and can usually install the one visit.",
+      "Most repairs are completed in one visit because our trucks carry the common failure parts. If the tank itself has failed, we will quote replacement immediately and can usually install it in one visit.",
     residential:
       "Garage and closet installations are the norm in Bakersfield homes, and both bring their own code requirements for strapping, drain pans and combustion air. We check those during any repair visit and tell you if something is out of compliance.",
 

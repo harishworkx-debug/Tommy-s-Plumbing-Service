@@ -38,7 +38,7 @@ export const Route = createFileRoute("/")({
     pageHead({
       title: "Plumber in Bakersfield, CA | Tommy's Plumbing Service",
       description:
-        "Tommy's Plumbing Service provides plumbing repair, drain cleaning, sewer, leak detection and water heater services in Bakersfield, CA. Call today.",
+        "Need a plumber in Bakersfield, CA? Tommy's Plumbing Service provides plumbing repairs, drain cleaning, sewer services and water heater repair. Call for service.",
       path: "/",
     }),
   component: Home,
@@ -91,10 +91,10 @@ function Home() {
                 <Clock className="h-3.5 w-3.5" /> Fast & Reliable Service
               </span>
               <h1 className="mt-5 text-4xl text-navy-foreground md:text-6xl">
-                Plumber in Bakersfield, CA
+                Trusted Plumbing Services in Bakersfield, CA
               </h1>
               <p className="mt-5 text-lg leading-relaxed text-navy-foreground/80">
-                Tommy's Plumbing Service provides residential and commercial plumbing repair, drain cleaning, sewer services, leak detection and water heater services throughout Bakersfield and surrounding Kern County communities.
+                When you need a reliable plumber in Bakersfield, CA, Tommy's Plumbing Service is ready to help with residential and commercial plumbing needs. From leaking pipes and clogged drains to water heater repairs and sewer line problems, our team provides practical plumbing solutions throughout Bakersfield and surrounding Kern County communities.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <CallButton />

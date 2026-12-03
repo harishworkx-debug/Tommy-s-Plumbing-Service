@@ -141,7 +141,7 @@ export const locations: Location[] = [
       "Only minutes from Rosedale, so response times stay short",
       "24/7 availability for burst lines and after-hours emergencies",
       "Experience with newer PEX and manifold systems as well as older plumbing",
-      "upfront pricing and a 10% senior and military discount",
+      "Upfront pricing and a 10% senior and military discount",
       "licensed, bonded, and insured, California State License #957013",
     ],
     process: [
